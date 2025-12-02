@@ -1,0 +1,20 @@
+[
+    {
+        "type": "livre",
+        "titre": "Le Seigneur des Anneaux",
+        "annee": 1954,
+        "auteur": "Tolkien"
+    },
+    {
+        "type": "magazine",
+        "titre": "National Geographic",
+        "annee": 2023,
+        "numero": 105
+    },
+    {
+        "type": "livre",
+        "titre": "Apprendre Python",
+        "annee": 2024,
+        "auteur": "Guido"
+    }
+]
